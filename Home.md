@@ -1,4 +1,4 @@
-# Welcome to the CaD @ Pitt Data Dictionary!
+# Welcome to the CaD@Pitt Data Dictionary!
 ## [UNDER CONSTRUCTION]
 
 ## Table of Contents
