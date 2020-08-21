@@ -7,4 +7,4 @@
 04. [Serial Collections Metadata Element Set](https://github.com/CaDatPitt/data-layers/wiki/4.-Serial-Collection-Metadata-Element-Set)
 05. [Monograph Collection Metadata Element Set](https://github.com/CaDatPitt/data-layers/wiki/5.-Monograph-Collection-Metadata-Element-Set)
 06. [Application Profiles](https://github.com/CaDatPitt/data-layers/wiki/6.-Application-Profiles)
-07. [Metadata Element Set Chart](https://github.com/CaDatPitt/data-layers/wiki/6.-Metadata-Element-Set-Chart)
+07. [Metadata Element Set Chart](https://github.com/CaDatPitt/data-layers/wiki/7.-Metadata-Element-Set-Chart)
